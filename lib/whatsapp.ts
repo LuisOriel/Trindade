@@ -7,7 +7,6 @@ export function createCheckoutWhatsAppLink(service: string, offer: string, inter
     `Serviço: ${service}`,
     `Opção: ${offer}`,
     `Interesse: ${interest}`,
-    "Origem: Checkout do site",
   ].join("\n");
 
   url.searchParams.set("text", message);
